@@ -1,0 +1,18 @@
+{
+  "name": "misclick",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Sends AI visitors through a website to find where real people will give up, then drafts and re-tests fixes.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "start": "node server.js",
+    "share": "node share.js",
+    "train": "node train.js"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

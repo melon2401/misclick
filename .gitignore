@@ -1,0 +1,8 @@
+login.json
+data.jsonl
+rules.json
+model.json
+node_modules/
+.DS_Store
+.env
+runs/
