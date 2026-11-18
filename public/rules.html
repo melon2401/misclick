@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Misclick scoring rules</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="top"><b>Misclick</b><nav><a href="/">Test a site</a><a href="/visitors">Real visitors</a><a href="/compare">AI vs people</a><a href="/rules" aria-current="page">Scoring rules</a><a href="/try" target="_blank">Friend test</a></nav></div>
+    <h1>What counts as stuck?</h1>
+  </header>
+  <main class="rules">
+    <section id="set">
+      <p>Each sign adds points to a visitor’s score, and the score halves every 25 seconds without trouble. Move the sliders to what you think is fair.</p>
+      <div id="list"></div>
+      <div class="save"><label for="why">Why did you choose these numbers? This is what an interviewer will ask.</label></div>
+      <textarea id="why"></textarea>
+      <div class="save"><button id="save" class="solid">Save my rules</button><button id="reset">Back to the starting numbers</button><span id="saved" role="status"></span></div>
+    </section>
+    <aside><div>
+      <h2>How your rules do</h2>
+      <p id="source"></p>
+      <p class="big" id="caught"></p>
+      <p class="big" id="false"></p>
+      <h3 id="wrongTitle"></h3>
+      <ul class="miss" id="wrong"></ul>
+    </div></aside>
+  </main>
+  <script src="/features.js"></script>
+  <script src="/engine.js"></script>
+  <script src="/sessions.js"></script>
+  <script src="/rules.js"></script>
+</body>
+</html>
