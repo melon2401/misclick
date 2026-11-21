@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Misclick</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body class="home">
+  <header>
+    <div class="top"><b>Misclick</b><nav><a href="/" aria-current="page">Test a site</a><a href="/visitors">Real visitors</a><a href="/compare">AI vs people</a><a href="/rules">Scoring rules</a><a href="/try" target="_blank">Friend test</a></nav></div>
+    <div class="hero" id="hero">
+      <h1>Where will people get stuck on your website?</h1>
+      <div class="art" aria-hidden="true">
+        <div class="win a"><div class="t"><span>your-shop.com</span><i></i></div><div class="in"><svg id="art" viewBox="0 0 520 330"></svg></div></div>
+        <div class="win b"><div class="t"><span>In a hurry</span><i></i></div><div class="in"><p><span id="heroface"></span><span>Come on. Is this button broken?</span></p><span class="ok">Give up</span></div></div>
+      </div>
+    </div>
+    <div id="doing" hidden><h1 id="headline"></h1><p id="summary"></p><div class="go"><button id="stop">Stop</button><button id="again" hidden>Test something else</button></div></div>
+    <form id="form" class="win">
+      <div class="t"><span>New test</span><i></i></div>
+      <div class="in">
+        <div class="ask">
+          <label class="wide">Website<input id="url" type="text" inputmode="url" autocomplete="url" spellcheck="false" required placeholder="yoursite.com"></label>
+          <label class="wide">What should they try to do?<input id="goal" type="text" required maxlength="300" placeholder="Buy a blue T-shirt in medium"></label>
+        </div>
+        <fieldset><legend>Who should try it?</legend><div id="who"></div></fieldset>
+        <details id="more"><summary>Draft fixes too</summary>
+          <label class="wide">Folder with this site’s code<input id="folder" type="text" spellcheck="false" placeholder="~/code/my-site"></label>
+          <p>When you ask for a fix, the code around that problem is sent to your AI model. Nothing in the folder is changed.</p>
+        </details>
+        <label class="tick" id="permit" hidden><input id="permission" type="checkbox">This is my site, or I have permission to test it</label>
+        <div class="go"><button class="solid" id="go">Send them in</button><p id="ready" role="status"></p></div>
+        <p id="try">No site handy? Try a practice one: <button type="button" data-url="/sites/shop/" data-goal="Add the Jelly Keyboard to your cart">Shop</button><button type="button" data-url="/sites/product/" data-goal="Add two of this product to your cart">Product page</button><button type="button" data-url="/sites/blog/" data-goal="Send the blog's owner a message">Blog</button></p>
+      </div>
+    </form>
+  </header>
+  <div id="stage" hidden>
+    <section class="win screen">
+      <div class="t"><span id="where"></span><i></i></div>
+      <div class="view" id="view"><img id="shot" alt=""><svg id="line" aria-hidden="true"></svg><div id="end" hidden></div></div>
+      <div class="film"><button id="prev" aria-label="Previous step"><svg viewBox="0 0 12 12"><path d="M0 0h2v12H0zM12 0v12L3 6z" stroke="none" fill="#12131c"/></svg></button><button id="play">Play</button><button id="next" aria-label="Next step"><svg viewBox="0 0 12 12"><path d="M10 0h2v12h-2zM0 0v12l9-6z" stroke="none" fill="#12131c"/></svg></button><input id="scrub" type="range" min="0" value="0" aria-label="Step"></div>
+    </section>
+    <section class="mind">
+      <div class="win"><div class="t"><span id="name"></span><i></i></div><div class="in"><div class="says"><span id="face"></span><div><blockquote id="say"></blockquote><p id="did"></p></div></div></div></div>
+      <div id="people"></div>
+    </section>
+  </div>
+  <section id="report" hidden><h2 id="reportTitle"></h2><div id="issues"></div></section>
+  <section id="past" hidden><h2>Earlier tests</h2><div id="tests"></div></section>
+  <script src="faces.js"></script>
+  <script src="scribble.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
