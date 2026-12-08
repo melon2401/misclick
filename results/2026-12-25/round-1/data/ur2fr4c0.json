@@ -1,0 +1,255 @@
+{
+ "id": "ur2fr4c0",
+ "url": "http://localhost:4000/fixed/011a3f57/",
+ "goal": "Add the Jelly Keyboard to your cart",
+ "own": true,
+ "brain": "gemma3:4b",
+ "at": 1798153194377,
+ "over": 1798153370674,
+ "cost": 0,
+ "note": "",
+ "study": null,
+ "parent": null,
+ "visitors": [
+  {
+   "id": "hurry",
+   "name": "In a hurry",
+   "about": "You're in a rush and skim. You read headings and buttons, not paragraphs. You give up fast when something doesn't work.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798153240942,
+     "url": "http://localhost:4000/fixed/011a3f57/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-0.jpg",
+     "notice": "I see the Jelly Keyboard listed with an 'Add to cart' button.",
+     "say": "Okay, let's get this keyboard in my cart.",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       732,
+       280
+      ],
+      [
+       753,
+       281
+      ],
+      [
+       782,
+       287
+      ],
+      [
+       818,
+       298
+      ],
+      [
+       857,
+       314
+      ],
+      [
+       899,
+       335
+      ],
+      [
+       941,
+       358
+      ],
+      [
+       982,
+       384
+      ],
+      [
+       1020,
+       411
+      ],
+      [
+       1053,
+       437
+      ],
+      [
+       1080,
+       463
+      ],
+      [
+       1100,
+       486
+      ],
+      [
+       1110,
+       505
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "New on the screen: Cart 1 | Added to cart"
+    },
+    {
+     "i": 1,
+     "t": 1798153282125,
+     "url": "http://localhost:4000/fixed/011a3f57/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-1.jpg",
+     "notice": "The cart now shows the Jelly Keyboard was added.",
+     "say": "Great, it's in the cart. Done.",
+     "confused": 0,
+     "reached": "yes",
+     "action": "done",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "yes",
+   "reasons": [],
+   "tired": false,
+   "error": ""
+  },
+  {
+   "id": "careful",
+   "name": "Careful reader",
+   "about": "You read everything before you click, and you want to be sure that something worked before you move on.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798153329813,
+     "url": "http://localhost:4000/fixed/011a3f57/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-0.jpg",
+     "notice": "Okay, I'm on the Tiny Signal website. I see the Jelly Keyboard listed with a price of $40 and an 'Add to cart' button.",
+     "say": "Let's see if I can add this keyboard to my cart.",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       728,
+       286
+      ],
+      [
+       746,
+       292
+      ],
+      [
+       773,
+       303
+      ],
+      [
+       806,
+       318
+      ],
+      [
+       844,
+       337
+      ],
+      [
+       884,
+       360
+      ],
+      [
+       926,
+       384
+      ],
+      [
+       967,
+       409
+      ],
+      [
+       1006,
+       434
+      ],
+      [
+       1041,
+       458
+      ],
+      [
+       1071,
+       479
+      ],
+      [
+       1093,
+       497
+      ],
+      [
+       1107,
+       510
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "New on the screen: Cart 1 | Added to cart"
+    },
+    {
+     "i": 1,
+     "t": 1798153370362,
+     "url": "http://localhost:4000/fixed/011a3f57/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-1.jpg",
+     "notice": "The Jelly Keyboard was just added to the cart.",
+     "say": "Great, it's in the cart!",
+     "confused": 0,
+     "reached": "yes",
+     "action": "done",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "yes",
+   "reasons": [],
+   "tired": false,
+   "error": ""
+  }
+ ],
+ "issues": [],
+ "fixes": []
+}
