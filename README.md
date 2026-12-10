@@ -2,6 +2,8 @@
 
 Sends AI visitors through a website to find where real people will give up, drafts a fix, then sends the visitors back in to check that it worked.
 
+**Does it work?** [The first tests with a real AI](results/2026-12-25/README.md) cover five websites. They show what it caught and what it got wrong.
+
 You need Node 20 or newer.
 
 ## 1. Set it up (once)
@@ -13,7 +15,7 @@ This installs one package and a browser for the visitors to use.
 **Give the visitors a brain.** Either:
 
 - **Claude:** copy `.env.example` to `.env` and paste an API key from https://platform.claude.com after `ANTHROPIC_API_KEY=`. This is paid separately from a Claude subscription. A visitor costs roughly a cent or less with the default small model. Drafting a fix uses a bigger model and costs a few cents.
-- **Free:** install Ollama (https://ollama.com), download a model, and leave it running. It's slower, and small models make weaker visitors.
+- **Free:** install Ollama (https://ollama.com), download a model, and leave it running. It's slower, and small models make weaker visitors. `gemma3:4b` was the best small one tried so far: `ollama pull gemma3:4b`, then set `OLLAMA_MODEL=gemma3:4b` in `.env`.
 
 Never put your key in a chat, in the code or on GitHub. `.env` is already kept out of git.
 
@@ -35,6 +37,8 @@ Open "Draft fixes too" and give the folder with the site's code. Then press **Dr
 2. The change is applied to a **copy**. Your files aren't touched. Edits that don't match the code exactly are refused.
 3. **Send the visitors back in** runs the same people on the copy and shows before and after.
 4. **Open a draft pull request** puts it on its own branch on GitHub, if the folder is a git repository and you're signed in with `gh auth login`. Nothing is merged.
+
+To save tests as a readable folder, run `node report.js results/my-test RUN_ID`. The ID is at the end of the test's address.
 
 Step 3 works for sites made of plain HTML, CSS and JavaScript files. For React, Next.js and similar, apply the change yourself and run the test again.
 
@@ -67,6 +71,7 @@ Add this to your own site and "Real visitors" shows people live. It never record
 | `ai/brain.js` | Talks to Claude or Ollama |
 | `public/misclick.js`, `public/engine.js` | Notices behaviour on a page, and scores it |
 | `public/style.css` | The look. Colours and fonts are at the top |
+| `report.js` | Saves finished tests as a folder |
 | `train.js`, `share.js`, `login.js`, `server.js` | Training, public link, password, server |
 
 `test/sample.jsonl` is simulated. Don't quote numbers from it.
