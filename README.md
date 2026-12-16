@@ -1,8 +1,16 @@
 # Misclick
 
-Sends AI visitors through a website to find where real people will give up, drafts a fix, then sends the visitors back in to check that it worked.
+**Find out where people get stuck on your website, before they leave.**
 
-**Does it work?** [The first tests with a real AI](results/2026-12-25/README.md) cover five websites. They show what it caught and what it got wrong.
+![Two AI visitors tried to buy a keyboard from a practice shop. Both gave up, because "Add to cart" does nothing.](docs/misclick.png)
+
+Misclick sends AI visitors to use a website the way customers would. It shows the exact spot where they get stuck, tells you what went wrong, and can write a fix and test it again.
+
+- **Different kinds of visitors.** Someone in a hurry, a careful reader, someone on a phone, someone using only a keyboard, and more.
+- **Proof, not just opinions.** Misclick checks for itself whether a click did anything. It also catches visitors who think they're done when they aren't.
+- **Real visitors too.** Add one line to your own site to see where real people struggle.
+
+The picture is from a real test: a small free AI model chose every step, and nobody told it the button was broken. [See every test so far, including what it got wrong.](results/2026-12-25/README.md)
 
 You need Node 20 or newer.
 
