@@ -1,0 +1,51 @@
+{
+ "id": "e16nuog0",
+ "url": "http://localhost:4000/fixed/011a3f57/",
+ "goal": "Add the Jelly Keyboard to your cart",
+ "own": true,
+ "brain": "qwen2.5:3b",
+ "at": 1798152301538,
+ "over": 1798152333490,
+ "cost": 0,
+ "note": "",
+ "study": null,
+ "parent": null,
+ "visitors": [
+  {
+   "id": "hurry",
+   "name": "In a hurry",
+   "about": "You're in a rush and skim. You read headings and buttons, not paragraphs. You give up fast when something doesn't work.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798152333175,
+     "url": "http://localhost:4000/fixed/011a3f57/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-0.jpg",
+     "notice": "Jelly Keyboard added to cart.",
+     "say": "Got it.",
+     "confused": 0,
+     "reached": "yes",
+     "action": "done",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "no",
+   "reasons": [],
+   "tired": false,
+   "error": ""
+  }
+ ],
+ "issues": [],
+ "fixes": []
+}

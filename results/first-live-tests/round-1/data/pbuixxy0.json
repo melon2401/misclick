@@ -1,0 +1,410 @@
+{
+ "id": "pbuixxy0",
+ "url": "https://www.demoblaze.com/",
+ "goal": "Add the Samsung galaxy s6 to your cart",
+ "own": false,
+ "brain": "gemma3:4b",
+ "at": 1798153372689,
+ "over": 1798153609098,
+ "cost": 0,
+ "note": "",
+ "study": null,
+ "parent": null,
+ "visitors": [
+  {
+   "id": "hurry",
+   "name": "In a hurry",
+   "about": "You're in a rush and skim. You read headings and buttons, not paragraphs. You give up fast when something doesn't work.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798153431390,
+     "url": "https://www.demoblaze.com/",
+     "page": "STORE",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-0.jpg",
+     "notice": "Okay, I see the product page. Let's find the Samsung galaxy s6.",
+     "say": "Ugh, so many phones. Where is it?",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Samsung galaxy s6",
+      "kind": "link",
+      "html": "<a href=\"prod.html?idp_=1\" class=\"hrefch\">Samsung galaxy s6</a>",
+      "x": 508,
+      "y": 598
+     },
+     "trail": [
+      [
+       719,
+       293
+      ],
+      [
+       713,
+       308
+      ],
+      [
+       702,
+       329
+      ],
+      [
+       687,
+       355
+      ],
+      [
+       669,
+       385
+      ],
+      [
+       648,
+       417
+      ],
+      [
+       625,
+       450
+      ],
+      [
+       603,
+       483
+      ],
+      [
+       580,
+       514
+      ],
+      [
+       559,
+       542
+      ],
+      [
+       540,
+       566
+      ],
+      [
+       525,
+       584
+      ],
+      [
+       514,
+       595
+      ],
+      [
+       508,
+       598
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Samsung galaxy s6\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 1,
+     "t": 1798153475260,
+     "url": "https://www.demoblaze.com/prod.html?idp_=1",
+     "page": "STORE",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-1.jpg",
+     "notice": "The screen now shows the 'Add to cart' button.",
+     "say": "Ugh, finally! Let's just add it to the cart.",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a href=\"#\" onclick=\"addToCart(1)\" class=\"btn btn-success btn-lg\">Add to cart</a>",
+      "x": 622,
+      "y": 440
+     },
+     "trail": [
+      [
+       509,
+       595
+      ],
+      [
+       513,
+       588
+      ],
+      [
+       520,
+       578
+      ],
+      [
+       529,
+       565
+      ],
+      [
+       539,
+       550
+      ],
+      [
+       550,
+       534
+      ],
+      [
+       563,
+       517
+      ],
+      [
+       575,
+       500
+      ],
+      [
+       587,
+       484
+      ],
+      [
+       597,
+       470
+      ],
+      [
+       607,
+       458
+      ],
+      [
+       615,
+       448
+      ],
+      [
+       620,
+       442
+      ],
+      [
+       622,
+       440
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 17,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 2,
+     "t": 1798153510791,
+     "url": "https://www.demoblaze.com/prod.html?idp_=1",
+     "page": "STORE",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-2.jpg",
+     "notice": "Nothing changed, the cart is still empty.",
+     "say": "Seriously? It just added it and nothing changed!",
+     "confused": 6,
+     "reached": "no",
+     "action": "done",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 7,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "no",
+   "reasons": [
+    {
+     "rule": "deadClick",
+     "text": "Clicked “Add to cart” and nothing happened",
+     "name": "Add to cart",
+     "page": "STORE"
+    }
+   ],
+   "tired": false,
+   "error": ""
+  },
+  {
+   "id": "careful",
+   "name": "Careful reader",
+   "about": "You read everything before you click, and you want to be sure that something worked before you move on.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798153569746,
+     "url": "https://www.demoblaze.com/",
+     "page": "STORE",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-0.jpg",
+     "notice": "Okay, I see the Samsung Galaxy S6 listed. Let's add it to the cart.",
+     "say": "Hmm, it's here, but I don't see a button to add it. I need to click on the thing.",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Samsung galaxy s6",
+      "kind": "link",
+      "html": "<a href=\"prod.html?idp_=1\" class=\"hrefch\">Samsung galaxy s6</a>",
+      "x": 508,
+      "y": 598
+     },
+     "trail": [
+      [
+       717,
+       292
+      ],
+      [
+       709,
+       305
+      ],
+      [
+       696,
+       325
+      ],
+      [
+       680,
+       350
+      ],
+      [
+       660,
+       379
+      ],
+      [
+       639,
+       411
+      ],
+      [
+       616,
+       444
+      ],
+      [
+       594,
+       477
+      ],
+      [
+       572,
+       509
+      ],
+      [
+       552,
+       538
+      ],
+      [
+       535,
+       562
+      ],
+      [
+       521,
+       581
+      ],
+      [
+       512,
+       594
+      ],
+      [
+       508,
+       598
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Samsung galaxy s6\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 1,
+     "t": 1798153608788,
+     "url": "https://www.demoblaze.com/prod.html?idp_=1",
+     "page": "STORE",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-1.jpg",
+     "notice": "The cart icon is now highlighted.",
+     "say": "Did it actually go in the cart, or am I just seeing something?",
+     "confused": 6,
+     "reached": "no",
+     "action": "done",
+     "target": {
+      "name": "Cart",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"cart.html\" id=\"cartur\">Cart</a>",
+      "x": 628,
+      "y": 37
+     },
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "no",
+   "reasons": [],
+   "tired": false,
+   "error": ""
+  }
+ ],
+ "issues": [
+  {
+   "key": "/prod.html|Add to cart",
+   "page": "STORE",
+   "path": "/prod.html",
+   "name": "Add to cart",
+   "kinds": {
+    "nothing": 1
+   },
+   "who": [
+    "hurry"
+   ],
+   "gaveUp": [],
+   "quotes": [
+    {
+     "who": "hurry",
+     "say": "Seriously? It just added it and nothing changed!",
+     "confused": 6
+    }
+   ],
+   "worst": 6,
+   "html": "<a href=\"#\" onclick=\"addToCart(1)\" class=\"btn btn-success btn-lg\">Add to cart</a>",
+   "shot": "hurry-2.jpg",
+   "at": {
+    "visitor": "hurry",
+    "i": 2
+   },
+   "title": "“Add to cart” does nothing",
+   "measured": true
+  },
+  {
+   "key": "/prod.html|Cart",
+   "page": "STORE",
+   "path": "/prod.html",
+   "name": "Cart",
+   "kinds": {},
+   "who": [
+    "careful"
+   ],
+   "gaveUp": [],
+   "quotes": [
+    {
+     "who": "careful",
+     "say": "Did it actually go in the cart, or am I just seeing something?",
+     "confused": 6
+    }
+   ],
+   "worst": 6,
+   "html": "<a class=\"nav-link\" href=\"cart.html\" id=\"cartur\">Cart</a>",
+   "shot": "careful-1.jpg",
+   "at": {
+    "visitor": "careful",
+    "i": 1
+   },
+   "title": "“Cart” is confusing",
+   "measured": false
+  }
+ ],
+ "fixes": []
+}
