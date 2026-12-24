@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Misclick</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="top"><b>Misclick</b><nav><a href="/">Test a site</a><a href="/visitors" aria-current="page">Real visitors</a><a href="/compare">AI vs people</a><a href="/rules">Scoring rules</a><a href="/try" target="_blank">Friend test</a></nav><span id="note"></span><label>Site <select id="site"><option value="">All sites</option></select></label><button id="out">Sign out</button></div>
+    <h1 id="headline">Waiting for visitors</h1>
+  </header>
+  <main>
+    <section id="people">
+      <h2>On your site now</h2>
+      <div id="now"></div>
+      <h2 id="leftTitle" hidden>Recently left</h2>
+      <div id="left"></div>
+    </section>
+    <aside><div>
+      <h2>Fix these first</h2>
+      <ol id="fixes"></ol>
+      <p id="nofix">Problems show up here once visitors run into them, worst first.</p>
+    </div></aside>
+  </main>
+  <script src="features.js"></script>
+  <script src="engine.js"></script>
+  <script src="scribble.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
