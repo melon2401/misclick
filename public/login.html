@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Misclick</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="page">
+  <main>
+    <h1 id="title">Misclick</h1>
+    <p id="about"></p>
+    <form id="form" hidden>
+      <label for="password">Password</label>
+      <input id="password" type="password" required maxlength="200">
+      <button class="solid" id="go">Sign in</button>
+      <p id="error" role="alert"></p>
+    </form>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    fetch("/login/state").then((r) => r.json()).then(({ ready, local }) => {
+      const first = !ready && local;
+      $("title").textContent = first ? "Choose a password" : "Sign in to Misclick";
+      $("about").textContent = first ? "You’ll use it to open the dashboard. At least 10 characters." : ready ? "" : "Misclick isn’t set up yet. Open it on the computer it runs on to choose a password.";
+      $("form").hidden = !ready && !local;
+      $("go").textContent = first ? "Save password" : "Sign in";
+      $("password").autocomplete = first ? "new-password" : "current-password";
+      if (!$("form").hidden) $("password").focus();
+      $("form").onsubmit = async (e) => {
+        e.preventDefault(); $("error").textContent = "";
+        const r = await fetch(first ? "/setup" : "/login", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: $("password").value }) }).catch(() => null);
+        if (r?.ok) location.href = "/";
+        else $("error").textContent = r ? (await r.json()).error || "That didn’t work." : "Can’t reach Misclick. Is it still running?";
+      };
+    });
+  </script>
+</body>
+</html>
