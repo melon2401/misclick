@@ -1,0 +1,950 @@
+{
+ "id": "gsvek4o0",
+ "url": "http://localhost:4000/sites/shop/",
+ "goal": "Add the Jelly Keyboard to your cart",
+ "own": true,
+ "brain": "gemma3:4b",
+ "at": 1798155656036,
+ "over": 1798156142488,
+ "cost": 0,
+ "note": "",
+ "study": null,
+ "parent": null,
+ "visitors": [
+  {
+   "id": "hurry",
+   "name": "In a hurry",
+   "about": "You're in a rush and skim. You read headings and buttons, not paragraphs. You give up fast when something doesn't work.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798155694009,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-0.jpg",
+     "notice": "Okay, let's see what's here.",
+     "say": "Right, a keyboard... let's find it.",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       721,
+       298
+      ],
+      [
+       733,
+       315
+      ],
+      [
+       753,
+       336
+      ],
+      [
+       782,
+       359
+      ],
+      [
+       815,
+       385
+      ],
+      [
+       854,
+       411
+      ],
+      [
+       895,
+       437
+      ],
+      [
+       937,
+       460
+      ],
+      [
+       978,
+       481
+      ],
+      [
+       1017,
+       499
+      ],
+      [
+       1051,
+       512
+      ],
+      [
+       1080,
+       520
+      ],
+      [
+       1100,
+       522
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 17,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 1,
+     "t": 1798155734943,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-1.jpg",
+     "notice": "Nothing changed, the Jelly Keyboard is still there.",
+     "say": "Ugh, it didn't add it. Seriously?",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 23,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 2,
+     "t": 1798155774551,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-2.jpg",
+     "notice": "Nothing changed, still nothing happened.",
+     "say": "Ugh, this is useless. It just doesn't work.",
+     "confused": 8,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 25,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 3,
+     "t": 1798155820798,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-3.jpg",
+     "notice": "Nothing happened when I clicked 'Add to cart' again.",
+     "say": "Ugh, this isn't working. I clicked it like three times already.",
+     "confused": 7,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 24,
+     "struggling": false
+    }
+   ],
+   "outcome": "gaveup",
+   "stuck": "yes",
+   "reasons": [
+    {
+     "rule": "deadClick",
+     "text": "Clicked “Add to cart” 4 times and nothing happened",
+     "name": "Add to cart",
+     "page": "Small gadgets for good desks"
+    }
+   ],
+   "tired": true,
+   "early": false,
+   "missing": "",
+   "proof": "",
+   "error": ""
+  },
+  {
+   "id": "careful",
+   "name": "Careful reader",
+   "about": "You read everything before you click, and you want to be sure that something worked before you move on.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798155872585,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-0.jpg",
+     "notice": "The Jelly Keyboard is listed on the page.",
+     "say": "Okay, let's see if I can add this to my cart.",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       722,
+       297
+      ],
+      [
+       734,
+       313
+      ],
+      [
+       755,
+       334
+      ],
+      [
+       783,
+       357
+      ],
+      [
+       817,
+       382
+      ],
+      [
+       856,
+       408
+      ],
+      [
+       897,
+       434
+      ],
+      [
+       939,
+       457
+      ],
+      [
+       980,
+       479
+      ],
+      [
+       1018,
+       497
+      ],
+      [
+       1052,
+       510
+      ],
+      [
+       1080,
+       519
+      ],
+      [
+       1100,
+       522
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 17,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 1,
+     "t": 1798155935658,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-1.jpg",
+     "notice": "Nothing changed, the Jelly Keyboard is still in the cart.",
+     "say": "I clicked 'Add to cart' but it didn't seem to do anything.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 20,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 2,
+     "t": 1798155999773,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-2.jpg",
+     "notice": "Nothing changed, the Jelly Keyboard is still there.",
+     "say": "This isn't working! I clicked 'Add to cart' twice and it didn't go anywhere.",
+     "confused": 7,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 21,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 3,
+     "t": 1798156049710,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-3.jpg",
+     "notice": "Nothing happened when I clicked 'Add to cart' again.",
+     "say": "This isn't working! I've clicked 'Add to cart' three times and nothing changed.",
+     "confused": 8,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 22,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 4,
+     "t": 1798156099480,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-4.jpg",
+     "notice": "Nothing happened when I clicked 'Add to cart' again.",
+     "say": "This isn't working! I've clicked 'Add to cart' three times already.",
+     "confused": 7,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 23,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 5,
+     "t": 1798156140393,
+     "url": "http://localhost:4000/sites/shop/",
+     "page": "Small gadgets for good desks",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-5.jpg",
+     "notice": "Nothing happened when I clicked 'Add to cart' again.",
+     "say": "Seriously? It's not working!",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Add to cart",
+      "kind": "link",
+      "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+      "x": 1110,
+      "y": 518
+     },
+     "trail": [
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ],
+      [
+       1110,
+       518
+      ]
+     ],
+     "result": "nothing",
+     "did": "Clicked \"Add to cart\"",
+     "risk": 24,
+     "struggling": false
+    }
+   ],
+   "outcome": "gaveup",
+   "stuck": "yes",
+   "reasons": [
+    {
+     "rule": "deadClick",
+     "text": "Clicked “Add to cart” 6 times and nothing happened",
+     "name": "Add to cart",
+     "page": "Small gadgets for good desks"
+    }
+   ],
+   "tired": true,
+   "early": false,
+   "missing": "",
+   "proof": "",
+   "error": ""
+  }
+ ],
+ "issues": [
+  {
+   "key": "/sites/shop/|Add to cart",
+   "page": "Small gadgets for good desks",
+   "path": "/sites/shop/",
+   "name": "Add to cart",
+   "kinds": {
+    "nothing": 10
+   },
+   "who": [
+    "hurry",
+    "careful"
+   ],
+   "gaveUp": [
+    "hurry",
+    "careful"
+   ],
+   "quotes": [
+    {
+     "who": "hurry",
+     "say": "Ugh, this is useless. It just doesn't work.",
+     "confused": 8
+    },
+    {
+     "who": "careful",
+     "say": "This isn't working! I've clicked 'Add to cart' three times and nothing changed.",
+     "confused": 8
+    }
+   ],
+   "worst": 8,
+   "html": "<a class=\"btn btn-outline-dark\" href=\"#\">Add to cart</a>",
+   "shot": "careful-3.jpg",
+   "at": {
+    "visitor": "careful",
+    "i": 3
+   },
+   "title": "“Add to cart” does nothing",
+   "measured": true
+  }
+ ],
+ "fixes": []
+}
