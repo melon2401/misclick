@@ -1,0 +1,822 @@
+{
+ "id": "ec6w8dc0",
+ "url": "https://webscraper.io/test-sites/e-commerce/allinone",
+ "goal": "Find the price of any tablet",
+ "own": false,
+ "brain": "gemma3:4b",
+ "at": 1798153610485,
+ "over": 1798154055513,
+ "cost": 0,
+ "note": "",
+ "study": null,
+ "parent": null,
+ "visitors": [
+  {
+   "id": "hurry",
+   "name": "In a hurry",
+   "about": "You're in a rush and skim. You read headings and buttons, not paragraphs. You give up fast when something doesn't work.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798153675546,
+     "url": "https://webscraper.io/test-sites/e-commerce/allinone",
+     "page": "Test Sites",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-0.jpg",
+     "notice": "I'm on a page with prices of tablets listed.",
+     "say": "Okay, let's find a tablet price.",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Accept",
+      "kind": "button",
+      "html": "<button data-tid=\"banner-accept\" class=\"termly-styles-module-root-ffccfb termly-styles-module-primary-ce76ad termly-styles-module-solid-b00f91 termly-styles-button-a4543c t-acceptAllButton\" style=\"background: var(--termly-override-button-background-color, #037c89); border-color: var(--termly-override-button-background-color, #037c89); color: var(--termly-override-button-text-color, #ffffff); font-size: 12px; font-family: Roboto, &quot;Open Sans&quot;, Arial, Helvetica; font-weight: bold;\">Accept",
+      "x": 1139,
+      "y": 737
+     },
+     "trail": [
+      [
+       722,
+       297
+      ],
+      [
+       735,
+       319
+      ],
+      [
+       758,
+       351
+      ],
+      [
+       789,
+       389
+      ],
+      [
+       826,
+       433
+      ],
+      [
+       867,
+       481
+      ],
+      [
+       911,
+       529
+      ],
+      [
+       956,
+       576
+      ],
+      [
+       1000,
+       621
+      ],
+      [
+       1042,
+       661
+      ],
+      [
+       1078,
+       694
+      ],
+      [
+       1108,
+       719
+      ],
+      [
+       1129,
+       734
+      ],
+      [
+       1139,
+       737
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Accept\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 1,
+     "t": 1798153714069,
+     "url": "https://webscraper.io/test-sites/e-commerce/allinone",
+     "page": "Test Sites",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-1.jpg",
+     "notice": "I see a list of tablets with prices.",
+     "say": "Okay, let's find the price of a tablet.",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Asus VivoBook...",
+      "kind": "link",
+      "html": "<a href=\"/test-sites/e-commerce/allinone/product/60\" class=\"title\" title=\"Asus VivoBook X441NA-GA190\" itemprop=\"name\"> Asus VivoBook... </a>",
+      "x": 452,
+      "y": 743
+     },
+     "trail": [
+      [
+       1129,
+       720
+      ],
+      [
+       1101,
+       705
+      ],
+      [
+       1057,
+       691
+      ],
+      [
+       1002,
+       679
+      ],
+      [
+       938,
+       671
+      ],
+      [
+       868,
+       666
+      ],
+      [
+       795,
+       664
+      ],
+      [
+       722,
+       667
+      ],
+      [
+       652,
+       673
+      ],
+      [
+       588,
+       683
+      ],
+      [
+       533,
+       695
+      ],
+      [
+       490,
+       710
+      ],
+      [
+       462,
+       726
+      ],
+      [
+       452,
+       743
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Asus VivoBook...\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 2,
+     "t": 1798153766716,
+     "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/60",
+     "page": "Web Scraper Cloud",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-2.jpg",
+     "notice": "Clicked on the Asus VivoBook X441NA-GA190. Now looking for the price of a tablet.",
+     "say": "Ugh, this is a mess. Still no price.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Pricing",
+      "kind": "link",
+      "html": "<a class=\"nav-link v2-navbar__link\" id=\"pricing-nav-link\" href=\"/pricing\">Pricing</a>",
+      "x": 515,
+      "y": 74
+     },
+     "trail": [
+      [
+       449,
+       733
+      ],
+      [
+       447,
+       705
+      ],
+      [
+       447,
+       663
+      ],
+      [
+       449,
+       609
+      ],
+      [
+       453,
+       546
+      ],
+      [
+       458,
+       478
+      ],
+      [
+       464,
+       407
+      ],
+      [
+       471,
+       336
+      ],
+      [
+       479,
+       267
+      ],
+      [
+       487,
+       205
+      ],
+      [
+       495,
+       152
+      ],
+      [
+       503,
+       110
+      ],
+      [
+       510,
+       83
+      ],
+      [
+       515,
+       74
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Pricing\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 3,
+     "t": 1798153832565,
+     "url": "https://webscraper.io/pricing",
+     "page": "Web Scraper Cloud",
+     "y": 9867,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-3.jpg",
+     "notice": "The pricing page is displayed with monthly, annual, and project options.",
+     "say": "Ugh, just prices. This is taking forever.",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Pricing",
+      "kind": "link",
+      "html": "<a class=\"nav-link v2-navbar__link\" id=\"pricing-nav-link\" href=\"/pricing\">Pricing</a>",
+      "x": 515,
+      "y": 74
+     },
+     "trail": [
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Pricing\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 4,
+     "t": 1798153857476,
+     "url": "https://webscraper.io/pricing",
+     "page": "Web Scraper Cloud",
+     "y": 9867,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-4.jpg",
+     "notice": "The screen is still showing the pricing options.",
+     "say": "Ugh, this is useless. I just want to know how much a tablet costs.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Pricing",
+      "kind": "link",
+      "html": "<a class=\"nav-link v2-navbar__link\" id=\"pricing-nav-link\" href=\"/pricing\">Pricing</a>",
+      "x": 515,
+      "y": 74
+     },
+     "trail": [
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Pricing\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 5,
+     "t": 1798153881150,
+     "url": "https://webscraper.io/pricing",
+     "page": "Web Scraper Cloud",
+     "y": 9867,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-5.jpg",
+     "notice": "The screen is still showing the pricing options.",
+     "say": "Ugh, this is useless. It just shows prices.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Pricing",
+      "kind": "link",
+      "html": "<a class=\"nav-link v2-navbar__link\" id=\"pricing-nav-link\" href=\"/pricing\">Pricing</a>",
+      "x": 515,
+      "y": 74
+     },
+     "trail": [
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ],
+      [
+       515,
+       74
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Pricing\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 6,
+     "t": 1798153903808,
+     "url": "https://webscraper.io/pricing",
+     "page": "Web Scraper Cloud",
+     "y": 9867,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-6.jpg",
+     "notice": "The screen is still showing the pricing options.",
+     "say": "Ugh, this is useless. It just keeps showing the prices.",
+     "confused": 7,
+     "reached": "no",
+     "action": "give_up",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Gave up",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "gaveup",
+   "stuck": "no",
+   "reasons": [],
+   "tired": false,
+   "error": ""
+  },
+  {
+   "id": "careful",
+   "name": "Careful reader",
+   "about": "You read everything before you click, and you want to be sure that something worked before you move on.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798153961272,
+     "url": "https://webscraper.io/test-sites/e-commerce/allinone",
+     "page": "Test Sites",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-0.jpg",
+     "notice": "I've landed on a page with some prices listed for tablets.",
+     "say": "Okay, let's see if I can find the prices of these tablets.",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Accept",
+      "kind": "button",
+      "html": "<button data-tid=\"banner-accept\" class=\"termly-styles-module-root-ffccfb termly-styles-module-primary-ce76ad termly-styles-module-solid-b00f91 termly-styles-button-a4543c t-acceptAllButton\" style=\"background: var(--termly-override-button-background-color, #037c89); border-color: var(--termly-override-button-background-color, #037c89); color: var(--termly-override-button-text-color, #ffffff); font-size: 12px; font-family: Roboto, &quot;Open Sans&quot;, Arial, Helvetica; font-weight: bold;\">Accept",
+      "x": 1139,
+      "y": 737
+     },
+     "trail": [
+      [
+       718,
+       301
+      ],
+      [
+       728,
+       327
+      ],
+      [
+       747,
+       361
+      ],
+      [
+       775,
+       403
+      ],
+      [
+       810,
+       449
+      ],
+      [
+       850,
+       497
+      ],
+      [
+       893,
+       546
+      ],
+      [
+       939,
+       593
+      ],
+      [
+       984,
+       636
+      ],
+      [
+       1028,
+       674
+      ],
+      [
+       1067,
+       705
+      ],
+      [
+       1100,
+       727
+      ],
+      [
+       1125,
+       738
+      ],
+      [
+       1139,
+       737
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Accept\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 1,
+     "t": 1798154004756,
+     "url": "https://webscraper.io/test-sites/e-commerce/allinone",
+     "page": "Test Sites",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-1.jpg",
+     "notice": "I see a list of tablets with prices. This is good.",
+     "say": "Okay, let's see what the prices are for these tablets.",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Asus VivoBook...",
+      "kind": "link",
+      "html": "<a href=\"/test-sites/e-commerce/allinone/product/60\" class=\"title\" title=\"Asus VivoBook X441NA-GA190\" itemprop=\"name\"> Asus VivoBook... </a>",
+      "x": 452,
+      "y": 743
+     },
+     "trail": [
+      [
+       1129,
+       726
+      ],
+      [
+       1101,
+       715
+      ],
+      [
+       1058,
+       705
+      ],
+      [
+       1002,
+       698
+      ],
+      [
+       938,
+       692
+      ],
+      [
+       868,
+       689
+      ],
+      [
+       795,
+       688
+      ],
+      [
+       722,
+       690
+      ],
+      [
+       652,
+       695
+      ],
+      [
+       588,
+       701
+      ],
+      [
+       533,
+       710
+      ],
+      [
+       490,
+       720
+      ],
+      [
+       462,
+       731
+      ],
+      [
+       452,
+       743
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Asus VivoBook...\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 2,
+     "t": 1798154054968,
+     "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/60",
+     "page": "Test Sites",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-2.jpg",
+     "notice": "I clicked on the Asus VivoBook and now I see a listing with a price.",
+     "say": "Okay, I see the price. That's what I came here for.",
+     "confused": 0,
+     "reached": "yes",
+     "action": "done",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "no",
+   "reasons": [],
+   "tired": false,
+   "error": ""
+  }
+ ],
+ "issues": [
+  {
+   "key": "/pricing|Pricing",
+   "page": "Web Scraper Cloud",
+   "path": "/pricing",
+   "name": "Pricing",
+   "kinds": {},
+   "who": [
+    "hurry"
+   ],
+   "gaveUp": [
+    "hurry"
+   ],
+   "quotes": [
+    {
+     "who": "hurry",
+     "say": "Ugh, this is useless. It just keeps showing the prices.",
+     "confused": 7
+    }
+   ],
+   "worst": 7,
+   "html": "<a class=\"nav-link v2-navbar__link\" id=\"pricing-nav-link\" href=\"/pricing\">Pricing</a>",
+   "shot": "hurry-6.jpg",
+   "at": {
+    "visitor": "hurry",
+    "i": 6
+   },
+   "title": "“Pricing” is confusing",
+   "measured": false
+  },
+  {
+   "key": "/test-sites/e-commerce/allinone/product/60|Pricing",
+   "page": "Web Scraper Cloud",
+   "path": "/test-sites/e-commerce/allinone/product/60",
+   "name": "Pricing",
+   "kinds": {},
+   "who": [
+    "hurry"
+   ],
+   "gaveUp": [],
+   "quotes": [
+    {
+     "who": "hurry",
+     "say": "Ugh, this is a mess. Still no price.",
+     "confused": 6
+    }
+   ],
+   "worst": 6,
+   "html": "<a class=\"nav-link v2-navbar__link\" id=\"pricing-nav-link\" href=\"/pricing\">Pricing</a>",
+   "shot": "hurry-2.jpg",
+   "at": {
+    "visitor": "hurry",
+    "i": 2
+   },
+   "title": "“Pricing” is confusing",
+   "measured": false
+  }
+ ],
+ "fixes": []
+}

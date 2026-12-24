@@ -1,0 +1,667 @@
+{
+ "id": "1xrsvvs0",
+ "url": "https://sweetshop.netlify.app/",
+ "goal": "Add a bag of sweets to your basket",
+ "own": false,
+ "brain": "gemma3:4b",
+ "at": 1798155400278,
+ "over": 1798155654129,
+ "cost": 0,
+ "note": "",
+ "study": null,
+ "parent": null,
+ "visitors": [
+  {
+   "id": "hurry",
+   "name": "In a hurry",
+   "about": "You're in a rush and skim. You read headings and buttons, not paragraphs. You give up fast when something doesn't work.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798155445042,
+     "url": "https://sweetshop.netlify.app/",
+     "page": "Your Basket",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-0.jpg",
+     "notice": "I've just landed on the Sweet Shop page.",
+     "say": "Right, let's get some sweets!",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "0 Basket",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+      "x": 1137,
+      "y": 28
+     },
+     "trail": [
+      [
+       722,
+       277
+      ],
+      [
+       736,
+       261
+      ],
+      [
+       759,
+       240
+      ],
+      [
+       790,
+       215
+      ],
+      [
+       827,
+       188
+      ],
+      [
+       868,
+       160
+      ],
+      [
+       912,
+       131
+      ],
+      [
+       957,
+       105
+      ],
+      [
+       1001,
+       80
+      ],
+      [
+       1042,
+       59
+      ],
+      [
+       1078,
+       42
+      ],
+      [
+       1107,
+       31
+      ],
+      [
+       1127,
+       26
+      ],
+      [
+       1137,
+       28
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"0 Basket\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 1,
+     "t": 1798155484132,
+     "url": "https://sweetshop.netlify.app/basket",
+     "page": "Your Basket",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-1.jpg",
+     "notice": "The basket is still empty.",
+     "say": "Right, let's get some sweets in this thing.",
+     "confused": 3,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "0 Basket",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+      "x": 1137,
+      "y": 28
+     },
+     "trail": [
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"0 Basket\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 2,
+     "t": 1798155503324,
+     "url": "https://sweetshop.netlify.app/basket",
+     "page": "Your Basket",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-2.jpg",
+     "notice": "Still just the basket, nothing's changed.",
+     "say": "This is pointless, I clicked it already.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "0 Basket",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+      "x": 1137,
+      "y": 28
+     },
+     "trail": [
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"0 Basket\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 3,
+     "t": 1798155523664,
+     "url": "https://sweetshop.netlify.app/basket",
+     "page": "Your Basket",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-3.jpg",
+     "notice": "Still just the empty basket. This is annoying.",
+     "say": "Ugh, nothing's happening! This is a waste of time.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "0 Basket",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+      "x": 1137,
+      "y": 28
+     },
+     "trail": [
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"0 Basket\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 4,
+     "t": 1798155543547,
+     "url": "https://sweetshop.netlify.app/basket",
+     "page": "Your Basket",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-4.jpg",
+     "notice": "Still just the basket page, nothing's changed.",
+     "say": "This is pointless, I just clicked the basket twice.",
+     "confused": 6,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "0 Basket",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+      "x": 1137,
+      "y": 28
+     },
+     "trail": [
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ],
+      [
+       1137,
+       28
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"0 Basket\"",
+     "risk": 0,
+     "struggling": false,
+     "after": "Nothing on the screen changed"
+    },
+    {
+     "i": 5,
+     "t": 1798155563256,
+     "url": "https://sweetshop.netlify.app/basket",
+     "page": "Your Basket",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "hurry-5.jpg",
+     "notice": "Still just the basket page, nothing's changed.",
+     "say": "This is pointless, I just clicked the basket!",
+     "confused": 3,
+     "reached": "no",
+     "action": "give_up",
+     "target": null,
+     "trail": [],
+     "result": "",
+     "did": "Gave up",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "gaveup",
+   "stuck": "no",
+   "reasons": [],
+   "tired": false,
+   "early": false,
+   "missing": "",
+   "proof": "",
+   "error": ""
+  },
+  {
+   "id": "careful",
+   "name": "Careful reader",
+   "about": "You read everything before you click, and you want to be sure that something worked before you move on.",
+   "state": "done",
+   "steps": [
+    {
+     "i": 0,
+     "t": 1798155602957,
+     "url": "https://sweetshop.netlify.app/",
+     "page": "Browse sweets",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-0.jpg",
+     "notice": "I've just landed on the Sweet Shop page.",
+     "say": "Right, let's see what sweets they have...",
+     "confused": 0,
+     "reached": "no",
+     "action": "click",
+     "target": {
+      "name": "Browse Sweets",
+      "kind": "link",
+      "html": "<a class=\"btn btn-primary btn-lg sweets\" href=\"/sweets\">Browse Sweets</a>",
+      "x": 176,
+      "y": 374
+     },
+     "trail": [
+      [
+       714,
+       301
+      ],
+      [
+       694,
+       317
+      ],
+      [
+       662,
+       334
+      ],
+      [
+       620,
+       350
+      ],
+      [
+       570,
+       366
+      ],
+      [
+       515,
+       379
+      ],
+      [
+       457,
+       390
+      ],
+      [
+       399,
+       397
+      ],
+      [
+       343,
+       402
+      ],
+      [
+       291,
+       403
+      ],
+      [
+       246,
+       401
+      ],
+      [
+       210,
+       395
+      ],
+      [
+       186,
+       386
+      ],
+      [
+       176,
+       374
+      ]
+     ],
+     "result": "ok",
+     "did": "Clicked \"Browse Sweets\"",
+     "risk": 0,
+     "struggling": false,
+     "after": ""
+    },
+    {
+     "i": 1,
+     "t": 1798155640684,
+     "url": "https://sweetshop.netlify.app/sweets",
+     "page": "Browse sweets",
+     "y": 0,
+     "w": 1200,
+     "h": 820,
+     "shot": "careful-1.jpg",
+     "notice": "The basket has increased by 1 item.",
+     "say": "Right, let's see what's in the basket now.",
+     "confused": 3,
+     "reached": "no",
+     "action": "done",
+     "target": {
+      "name": "0 Basket",
+      "kind": "link",
+      "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+      "x": 1137,
+      "y": 28
+     },
+     "trail": [],
+     "result": "",
+     "did": "Finished",
+     "risk": 0,
+     "struggling": false
+    }
+   ],
+   "outcome": "finished",
+   "stuck": "no",
+   "reasons": [],
+   "tired": false,
+   "early": true,
+   "missing": "no",
+   "proof": "Clicked \"Browse Sweets\"",
+   "error": ""
+  }
+ ],
+ "issues": [
+  {
+   "key": "/basket|0 Basket",
+   "page": "Your Basket",
+   "path": "/basket",
+   "name": "0 Basket",
+   "kinds": {},
+   "who": [
+    "hurry"
+   ],
+   "gaveUp": [
+    "hurry"
+   ],
+   "quotes": [
+    {
+     "who": "hurry",
+     "say": "This is pointless, I clicked it already.",
+     "confused": 6
+    }
+   ],
+   "worst": 6,
+   "html": "<a class=\"nav-link\" href=\"/basket\"><span class=\"badge badge-success\">0</span> Basket</a>",
+   "shot": "hurry-4.jpg",
+   "at": {
+    "visitor": "hurry",
+    "i": 4
+   },
+   "title": "“0 Basket” is confusing",
+   "measured": false
+  },
+  {
+   "key": "/sweets|:early",
+   "page": "Browse sweets",
+   "path": "/sweets",
+   "name": "",
+   "kinds": {
+    "early": 1
+   },
+   "who": [
+    "careful"
+   ],
+   "gaveUp": [],
+   "quotes": [
+    {
+     "who": "careful",
+     "say": "Right, let's see what's in the basket now.",
+     "confused": 3
+    }
+   ],
+   "worst": 0,
+   "html": "",
+   "shot": "careful-1.jpg",
+   "at": {
+    "visitor": "careful",
+    "i": 1
+   },
+   "missing": "no",
+   "title": "They think they’re done, but they aren’t",
+   "measured": true
+  }
+ ],
+ "fixes": []
+}
