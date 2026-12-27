@@ -10,7 +10,7 @@ Misclick sends AI visitors to use a website the way customers would. It shows th
 - **Proof, not just opinions.** Misclick checks for itself whether a click did anything. It also catches visitors who think they're done when they aren't.
 - **Real visitors too.** Add one line to your own site to see where real people struggle.
 
-The picture is from a real test: a small free AI model chose every step, and nobody told it the button was broken. [See every test so far, including what it got wrong.](results/2026-12-25/README.md)
+The picture is from a real test: a small free AI model chose every step, and nobody told it the button was broken. [See every test so far, including what it got wrong.](results/first-live-tests/README.md)
 
 You need Node 20 or newer.
 

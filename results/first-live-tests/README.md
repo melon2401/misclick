@@ -1,4 +1,6 @@
-# First tests with a real AI, 25 December 2026
+# First tests with a real AI
+
+The 18 runs took place on 24 December 2026 UTC (25 December in India, UTC+05:30). Both round reports show start times in UTC.
 
 18 tests, 32 visits, 158 steps. Nothing was scripted: a free model on an ordinary computer (`gemma3:4b`, and `qwen2.5:3b` at the start) saw each page and chose every step itself. It wasn't told that anything was broken. Two visitors were used: "In a hurry" and "Careful reader".
 
