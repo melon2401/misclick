@@ -1,5 +1,7 @@
 # Misclick
 
+**Project timeline.** Development began in late October 2026 and continued through November and December. Model training and testing ran alongside development.
+
 **Find out where people get stuck on your website, before they leave.**
 
 ![Two AI visitors tried to buy a keyboard from a practice shop. Both gave up, because "Add to cart" does nothing.](docs/misclick.png)

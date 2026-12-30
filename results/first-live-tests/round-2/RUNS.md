@@ -19,7 +19,7 @@
 
 ### demo.playwright.dev/todomvc
 
-Goal: Add milk to the list, then mark it as done. Played by `gemma3:4b`, 2026-12-24 23:22 UTC, 167 seconds. [Raw data](data/cz1wwk00.json)
+Goal: Add milk to the list, then mark it as done. Played by `gemma3:4b`, 167 seconds. [Raw data](data/cz1wwk00.json)
 
 - **They think they’re done, but they aren’t** (2 of 2 visitors, found by a second AI check)
 
@@ -45,7 +45,7 @@ Goal: Add milk to the list, then mark it as done. Played by `gemma3:4b`, 2026-12
 
 ### www.demoblaze.com
 
-Goal: Add the Samsung galaxy s6 to your cart. Played by `gemma3:4b`, 2026-12-24 23:25 UTC, 493 seconds. [Raw data](data/gmfi4py0.json)
+Goal: Add the Samsung galaxy s6 to your cart. Played by `gemma3:4b`, 493 seconds. [Raw data](data/gmfi4py0.json)
 
 - **“Cart” does nothing** (1 of 2 visitors, measured by Misclick)
 - **“Add to cart” is confusing** (1 of 2 visitors, only what they said)
@@ -82,7 +82,7 @@ Goal: Add the Samsung galaxy s6 to your cart. Played by `gemma3:4b`, 2026-12-24 
 
 ### Practice shop, after the fix
 
-Goal: Add the Jelly Keyboard to your cart. Played by `gemma3:4b`, 2026-12-24 23:33 UTC, 175 seconds. [Raw data](data/tsum1tk0.json)
+Goal: Add the Jelly Keyboard to your cart. Played by `gemma3:4b`, 175 seconds. [Raw data](data/tsum1tk0.json)
 
 - No problems reported.
 
@@ -108,7 +108,7 @@ Goal: Add the Jelly Keyboard to your cart. Played by `gemma3:4b`, 2026-12-24 23:
 
 ### sweetshop.netlify.app
 
-Goal: Add a bag of sweets to your basket. Played by `gemma3:4b`, 2026-12-24 23:36 UTC, 254 seconds. [Raw data](data/1xrsvvs0.json)
+Goal: Add a bag of sweets to your basket. Played by `gemma3:4b`, 254 seconds. [Raw data](data/1xrsvvs0.json)
 
 - **“0 Basket” is confusing** (1 of 2 visitors, only what they said)
 - **They think they’re done, but they aren’t** (1 of 2 visitors, found by a second AI check)
@@ -139,7 +139,7 @@ Goal: Add a bag of sweets to your basket. Played by `gemma3:4b`, 2026-12-24 23:3
 
 ### Practice shop
 
-Goal: Add the Jelly Keyboard to your cart. Played by `gemma3:4b`, 2026-12-24 23:40 UTC, 486 seconds. [Raw data](data/gsvek4o0.json)
+Goal: Add the Jelly Keyboard to your cart. Played by `gemma3:4b`, 486 seconds. [Raw data](data/gsvek4o0.json)
 
 - **“Add to cart” does nothing** (2 of 2 visitors, measured by Misclick)
 
@@ -171,7 +171,7 @@ Goal: Add the Jelly Keyboard to your cart. Played by `gemma3:4b`, 2026-12-24 23:
 
 ### webscraper.io/test-sites/e-commerce/allinone
 
-Goal: Find the price of any tablet. Played by `gemma3:4b`, 2026-12-24 23:49 UTC, 476 seconds. [Raw data](data/dw0np2y0.json)
+Goal: Find the price of any tablet. Played by `gemma3:4b`, 476 seconds. [Raw data](data/dw0np2y0.json)
 
 - **“Pricing” is confusing** (1 of 2 visitors, only what they said)
 - **“Pricing” is confusing** (1 of 2 visitors, only what they said)
